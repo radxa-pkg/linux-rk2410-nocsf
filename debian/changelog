@@ -1,3 +1,13 @@
+linux-rk2410-nocsf (6.1.84-20) unstable; urgency=medium
+
+  [ Xinming Chen ]
+  * fix: build AR0234 IMX214 and IMX577 sensors into kernel
+
+  [ github-actions[bot] ]
+  * chore: update submodules
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Fri, 25 Dec 2026 09:38:46 +0000
+
 linux-rk2410-nocsf (6.1.84-19) unstable; urgency=medium
 
   [ github-actions[bot] ]
